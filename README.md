@@ -14,6 +14,23 @@
 | 依存 | なし（Pure HTML + CSS + Vanilla JS） |
 | 推奨配置 | フルスクリーンのセクション切り替え、ポートフォリオ、オンボーディング |
 
+
+## スキルとして導入 / Install as a skill
+
+このリポジトリは Claude Code / Codex CLI 共通の **`SKILL.md`**（オープン標準）を同梱しており、AI エージェントのスキルとして使えます。リポジトリ自体をスキルディレクトリへリンクするだけです。
+
+This repo ships a cross-agent **`SKILL.md`** (open standard) usable by both Claude Code and Codex CLI. Just link the repo into the agent's skills directory.
+
+```bash
+# Claude Code
+ln -s "$(pwd)" ~/.claude/skills/anim-camera-dive
+# Codex CLI
+ln -s "$(pwd)" ~/.codex/skills/anim-camera-dive
+```
+
+エージェントを再起動すると `description` に基づき自動でマッチします（スキル名: `anim-camera-dive`）。
+Restart the agent; it is matched automatically by the skill's `description` (skill name: `anim-camera-dive`).
+
 ## 仕組み
 
 `.deck` に `perspective` を掛け、子の各 `.screen` を 3 状態のどれかに置くだけ。実際の 3D 変形は CSS が担当し、JS は `data-state` を切り替えるだけ。
