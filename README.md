@@ -2,7 +2,7 @@
 
 > カメラが現在画面を貫いて次画面へ潜り込む 3D ページ遷移。現在の画面は手前へ飛び抜け、次の画面が奥から迫り上がってくる。Pure CSS 3D（perspective + translateZ）、WebGL なし。
 
-**Live demo**: `./index.html`
+**Live demo**: https://torifo.github.io/animation-camera-dive/
 
 ## 概要
 
